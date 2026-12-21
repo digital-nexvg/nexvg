@@ -168,16 +168,6 @@ margin-top: 10px;
 
   transition:0.4s ease; }
 
-.logo-sub {
-  font-family: var(--script);
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--cyan-lt);
-  letter-spacing: .01em;
-  line-height: 1;
-  margin-top: 8px;
-  text-shadow: 0 0 16px rgba(61,217,229,.35);
-}
 
 .nav-desktop { display: flex; align-items: center; gap: 2px; }
 
@@ -1158,7 +1148,6 @@ footer { border-top: 1px solid var(--border); padding: 60px 5vw 36px; }
   .nav-desktop { display: none; }
   .btn-nav-cta { display: none; }
   .hamburger   { display: flex; }
-  .logo-sub    { display: none; }
 }
 
 @media (max-width: 600px) {
