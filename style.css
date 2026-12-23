@@ -466,7 +466,7 @@ margin-top: 10px;
 }
 
 .growth-bridge {
-  margin: 56px 0 64px;
+  margin: 56px 0 0;
   padding: 20px 24px;
   border-left: 2px solid var(--cyan-dk);
   background: rgba(61,217,229,.04);
@@ -1026,6 +1026,11 @@ section { position: relative; z-index: 1; }
   color: var(--text);
 }
 
+.solutions-light .solution-card { background: var(--surface); box-shadow: 0 1px 3px rgba(15,25,35,.05); }
+.solutions-light .solution-card:hover { background: var(--surface); border-color: rgba(18,129,150,.35); box-shadow: 0 10px 28px rgba(15,25,35,.08); }
+.solutions-light .solution-icon { background: var(--cyan-dim); border-color: rgba(18,129,150,.22); }
+.solutions-light .solution-link { color: var(--cyan); }
+
 .section-light .seg-card,
 .section-light .argument-visual-inner,
 .section-light .seg-search-box { box-shadow: 0 1px 3px rgba(15,25,35,.05); }
@@ -1363,7 +1368,8 @@ footer { border-top: 1px solid var(--border); padding: 60px 5vw 36px; }
 @media (max-width: 600px) {
   .nexvg-solutions { padding: 72px 0; }
   .growth-scenarios { padding: 24px 22px; }
-  .growth-bridge { margin: 36px 0 48px; padding: 18px 20px; }
+  .growth-bridge { margin: 36px 0 0; padding: 18px 20px; }
+  .solutions-light { padding: 72px 0; }
   .solutions-heading { margin-bottom: 32px; }
   .solutions-grid { grid-template-columns: 1fr; }
   .solution-card { min-height: 0; padding: 24px 22px; }
